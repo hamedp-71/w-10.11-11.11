@@ -124,6 +124,40 @@ rules:
 
 # Proxies list
 proxies:
+  - name: "HP IPv4 1"
+    type: masque
+    server: 162.159.198.191
+    port: 1701
+    private-key: MHcCAQEEIKr9K6oiqTFcgcRNHbG2nrnumVx4bq9Dtw+YDqhxSlcmoAoGCCqGSM49AwEHoUQDQgAEXZpY95kkv6lXHfTTDYvpVpKfd4+JA752HT+Vr2DAe2YlpvIQ7lf1c6fFZeStUh+ZnVXVfw0dIQRPywL19XHynQ==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8fce:c204:f550:2be3:38a9
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: tgju.org
+    network: h2
+
+  - name: "HP IPv4 2"
+    type: masque
+    server: 162.159.198.44
+    port: 4500
+    private-key: MHcCAQEEIKr9K6oiqTFcgcRNHbG2nrnumVx4bq9Dtw+YDqhxSlcmoAoGCCqGSM49AwEHoUQDQgAEXZpY95kkv6lXHfTTDYvpVpKfd4+JA752HT+Vr2DAe2YlpvIQ7lf1c6fFZeStUh+ZnVXVfw0dIQRPywL19XHynQ==
+    public-key: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEIaU7MToJm9NKp8YfGxR6r+/h4mcG7SxI8tsW8OR1A5tv/zCzVbCRRh2t87/kxnP6lAy0lkr7qYwu+ox+k3dr6w==
+    ip: 172.16.0.2
+    ipv6: 2606:4700:110:8fce:c204:f550:2be3:38a9
+    uri: https://cloudflareaccess.com
+    mtu: 1280
+    udp: true
+    remote-dns-resolve: true
+    congestion-controller: bbr
+    dns: [ 1.1.1.1, 8.8.8.8 ]
+    sni: tgju.org
+    network: h2
+    
   - name: "hp-71-IPv4"
     type: masque
     server: 162.159.198.16
